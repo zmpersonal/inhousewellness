@@ -1,9 +1,9 @@
-# ❌ 01_source run FAILED — 2026-11-26
+# ❌ 01_source run FAILED — 2026-12-14
 
 **Stage:** preflight
 
 ```
-Connectively rows marked non-manual without a relay address: ['connectively:1a20c15fa771c4c5:12']. The magic-link is an auth redirect, not a reply path, and no address may be constructed from the outlet name.
+Connectively rows marked non-manual without a relay address: ['connectively:1a263b8f878e7a95:12']. The magic-link is an auth redirect, not a reply path, and no address may be constructed from the outlet name.
 ```
 
 ## What this means
