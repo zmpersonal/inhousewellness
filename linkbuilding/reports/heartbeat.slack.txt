@@ -1,2 +1,3 @@
-:heartbeat: *01_source* 2026-11-23 — day 19 (+1 pending verification) · 51 items · 0 answerable / 6 marginal / 45 rejected
-push: last confirmed on remote: 2026-11-16 (40974ab6)
+:heartbeat: *01_source* 2026-12-17 — day 20 (+1 pending verification) · 494 items · 29 answerable / 108 marginal / 357 rejected
+29 answerable held as PROVISIONAL (unapproved expert) — no alert raised: FemFounder; CEO Medium; Morgan & Mallet; Vyara AI and Business (YouTube) / stefcheva.com
+push: last confirmed on remote: 2026-11-23 (6b28b178)
