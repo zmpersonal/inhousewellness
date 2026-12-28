@@ -64,8 +64,8 @@ plumbing problem and none of the five rows above apply to it.
 | | |
 |---|---|
 | Runs recorded (locally) | 51 |
-| Runs CONFIRMED on the remote | 50 |
-| **Days of evidence (verified)** | **22 (+1 pending verification) of 14** |
+| Runs CONFIRMED on the remote | 51 |
+| **Days of evidence (verified)** | **23 of 14** |
 | Calendar span of local runs | 105 day(s) |
 | Digest rows ingested | 2465 |
 | **Distinct requests** | **1583** |
@@ -134,7 +134,7 @@ plumbing problem and none of the five rows above apply to it.
 | 2026-11-23 | 2026-11-23T12:39:38 | 4 | 51 | 31 | 0 | 0 | 6 | 45 | 0 | ✅ |
 | 2026-12-17 | 2026-12-17T12:39:14 | 31 | 494 | 248 | 29 | 18 | 108 | 357 | 193 | ✅ |
 | 2026-12-21 | 2026-12-21T12:39:32 | 14 | 210 | 126 | 12 | 7 | 41 | 157 | 107 | ✅ |
-| 2026-12-28 | 2026-12-28T12:39:11 | 6 | 55 | 35 | 1 | 1 | 17 | 37 | 29 | ⏳ pending |
+| 2026-12-28 | 2026-12-28T12:39:11 | 6 | 55 | 35 | 1 | 1 | 17 | 37 | 29 | ✅ |
 
 The most recent run reads `pending` by design: verification happens after the commit exists, so `push-log.json` and this table are committed one run behind. A run that stays `pending` across the next run is a run that never persisted.
 
