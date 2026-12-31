@@ -63,18 +63,18 @@ plumbing problem and none of the five rows above apply to it.
 
 | | |
 |---|---|
-| Runs recorded (locally) | 51 |
+| Runs recorded (locally) | 52 |
 | Runs CONFIRMED on the remote | 51 |
-| **Days of evidence (verified)** | **23 of 14** |
-| Calendar span of local runs | 105 day(s) |
-| Digest rows ingested | 2465 |
-| **Distinct requests** | **1583** |
-| Answerable (rows) | 161 |
-| **Answerable (distinct requests)** | **124** |
-| Marginal (rows) | 587 |
-| Rejected (rows) | 1717 |
-| Since last answerable | 0 day(s) ago (2026-12-28) |
-| Deadline misses on arrival | 590 |
+| **Days of evidence (verified)** | **23 (+1 pending verification) of 14** |
+| Calendar span of local runs | 108 day(s) |
+| Digest rows ingested | 2801 |
+| **Distinct requests** | **1732** |
+| Answerable (rows) | 188 |
+| **Answerable (distinct requests)** | **139** |
+| Marginal (rows) | 647 |
+| Rejected (rows) | 1966 |
+| Since last answerable | 0 day(s) ago (2026-12-31) |
+| Deadline misses on arrival | 816 |
 
 ## Per run
 
@@ -135,6 +135,7 @@ plumbing problem and none of the five rows above apply to it.
 | 2026-12-17 | 2026-12-17T12:39:14 | 31 | 494 | 248 | 29 | 18 | 108 | 357 | 193 | ✅ |
 | 2026-12-21 | 2026-12-21T12:39:32 | 14 | 210 | 126 | 12 | 7 | 41 | 157 | 107 | ✅ |
 | 2026-12-28 | 2026-12-28T12:39:11 | 6 | 55 | 35 | 1 | 1 | 17 | 37 | 29 | ✅ |
+| 2026-12-31 | 2026-12-31T12:38:50 | 24 | 336 | 156 | 27 | 15 | 60 | 249 | 226 | ⏳ pending |
 
 The most recent run reads `pending` by design: verification happens after the commit exists, so `push-log.json` and this table are committed one run behind. A run that stays `pending` across the next run is a run that never persisted.
 
@@ -146,9 +147,9 @@ Reported per channel and never blended. All four proven links (healthline DR91, 
 
 | Channel | Items | Distinct | Answerable | Distinct answerable | Rate (distinct) | Marginal | Rejected | Reply path |
 |---|---|---|---|---|---|---|---|---|
-| **haro** | 1931 | 1102 | 104 | **72** | 6.5% | 468 | 1359 | direct (`reply+…@helpareporter.com`) |
-| **sos** | 440 | 387 | 50 | **45** | 11.6% | 93 | 297 | direct (journalist address in digest) |
-| **connectively** | 62 | 62 | 1 | **1** | 1.6% | 14 | 47 | manual (magic-link auth redirect) |
+| **haro** | 2203 | 1187 | 124 | **80** | 6.7% | 518 | 1561 | direct (`reply+…@helpareporter.com`) |
+| **sos** | 487 | 434 | 57 | **52** | 12.0% | 101 | 329 | direct (journalist address in digest) |
+| **connectively** | 79 | 79 | 1 | **1** | 1.3% | 16 | 62 | manual (magic-link auth redirect) |
 | **qwoted** | 32 | 32 | 6 | **6** | 18.8% | 12 | 14 | manual click-through |
 
 ### The 14-day clock
@@ -158,11 +159,11 @@ Reported per channel and never blended. All four proven links (healthline DR91, 
 | | |
 |---|---|
 | Clock start (first HARO digest) | 2026-09-15 |
-| Day of 14 | **105** |
-| HARO digest rows ingested | 1931 |
-| HARO distinct requests | 1102 |
-| HARO answerable rows | 104 |
-| **HARO distinct answerable requests** | **72** |
+| Day of 14 | **108** |
+| HARO digest rows ingested | 2203 |
+| HARO distinct requests | 1187 |
+| HARO answerable rows | 124 |
+| **HARO distinct answerable requests** | **80** |
 
 ## Items per day by source
 
@@ -191,6 +192,7 @@ Reported per channel and never blended. All four proven links (healthline DR91, 
 | 2026-12-17 | 65 | 0 | 400 | 29 | 494 (running 2278) |
 | 2026-12-21 | 26 | 0 | 106 | 0 | 132 (running 2410) |
 | 2026-12-28 | 10 | 0 | 40 | 5 | 55 (running 2465) |
+| 2026-12-31 | 47 | 0 | 272 | 17 | 336 (running 2801) |
 
 ## Qwoted — does the free tier bind?
 
@@ -221,6 +223,7 @@ Qwoted's free tier allows **7 pitch credits**. That cap only matters if answerab
 | 2026-12-17 | 0 | 0 |
 | 2026-12-21 | 0 | 0 |
 | 2026-12-28 | 0 | 0 |
+| 2026-12-31 | 0 | 0 |
 
 **Cumulative Qwoted answerable: 6.** Below the 7-credit cap, so the free tier is not yet the constraint.
 
@@ -230,23 +233,23 @@ This is the dataset that separates *the filter is too tight* from *the niche is 
 
 | Category of rejected item | Count |
 |---|---|
-| Business and Finance | 319 |
-| Health and Pharma | 315 |
-| General | 296 |
-| Lifestyle and Entertainment | 278 |
-| Travel | 123 |
-| Technology | 111 |
-| Gift Bags | 76 |
-| Podcasts | 47 |
-| Health | 45 |
-| Lifestyle and Fitness | 40 |
-| Biotech and Healthcare | 23 |
+| Health and Pharma | 421 |
+| Business and Finance | 343 |
+| General | 323 |
+| Lifestyle and Entertainment | 296 |
+| Travel | 150 |
+| Technology | 118 |
+| Gift Bags | 84 |
+| Health | 60 |
+| Lifestyle and Fitness | 49 |
+| Podcasts | 49 |
+| Biotech and Healthcare | 25 |
 | uncategorised | 14 |
-| Education | 8 |
+| Education | 9 |
 | Gift Bag Products | 8 |
-| Public Policy and Government | 5 |
+| Public Policy and Government | 6 |
 
 | Rejection reason | Count |
 |---|---|
-| no vocabulary for either expert | 1717 |
+| no vocabulary for either expert | 1966 |
 
